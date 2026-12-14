@@ -1,0 +1,431 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    background: #14243d;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 55px;
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    background: #3978ed;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    font-size: 21px;
+}
+
+.sidebar-label {
+    color: #8190a8;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-link {
+    background: transparent;
+    color: #b7c2d3;
+    padding: 14px;
+    border-radius: 9px;
+    text-align: left;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-link span {
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #29466d;
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 25px;
+    border-top: 1px solid #30415a;
+}
+
+.profile-avatar,
+.topbar-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #3978ed;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.sidebar-bottom p {
+    color: #9cabc0;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* MAIN AREA */
+
+.main-area {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 40px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+    margin-bottom: 7px;
+}
+
+.topbar p {
+    color: #7b8799;
+    font-size: 14px;
+}
+
+/* SUMMARY CARDS */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.summary-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(20, 36, 61, 0.05);
+    border: 1px solid #e9edf4;
+}
+
+.summary-card p {
+    color: #7b8799;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.summary-card h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+    color: #172033;
+}
+
+.summary-card span {
+    color: #929daf;
+    font-size: 12px;
+}
+
+.balance-summary {
+    background: #245bd5;
+}
+
+.balance-summary p,
+.balance-summary h2,
+.balance-summary span {
+    color: white;
+}
+
+/* COMMON SECTIONS */
+
+.transaction-box,
+.history-box,
+.account-card {
+    background: white;
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #e9edf4;
+    box-shadow: 0 4px 18px rgba(20, 36, 61, 0.04);
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    color: #8792a3;
+    font-size: 13px;
+}
+
+/* MONEY MANAGEMENT */
+
+.transaction-box input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #dce2eb;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+.transaction-box input:focus {
+    border-color: #3978ed;
+}
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.button-group button {
+    padding: 13px 20px;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+}
+
+.deposit-button {
+    background: #168b63;
+}
+
+.withdraw-button {
+    background: #e05252;
+}
+
+.deposit-button:hover {
+    background: #11734f;
+}
+
+.withdraw-button:hover {
+    background: #c53e3e;
+}
+
+/* TRANSACTION HISTORY */
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-buttons button {
+    background: #f0f3f8;
+    color: #667085;
+    padding: 9px 18px;
+    border-radius: 7px;
+}
+
+.filter-buttons button.selected-filter {
+    background: #245bd5;
+    color: white;
+}
+
+.transaction-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.transaction-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #eaf7f0;
+    color: #168b63;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+}
+
+.transaction-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.transaction-details p {
+    color: #8792a3;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.transaction-details small {
+    color: #a0aaba;
+    font-size: 10px;
+    overflow-wrap: anywhere;
+}
+
+.deposit-amount {
+    color: #168b63;
+}
+
+.withdraw-amount {
+    color: #e05252;
+}
+
+.empty-message {
+    color: #8792a3;
+    padding: 20px 0;
+}
+
+/* ACCOUNT PAGE */
+
+.account-card {
+    max-width: 600px;
+}
+
+.large-avatar {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: #245bd5;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.account-card > p {
+    color: #8792a3;
+    margin-top: 7px;
+    margin-bottom: 25px;
+}
+
+.account-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-top: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+.account-detail span {
+    color: #8792a3;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-area {
+        padding: 25px 20px;
+    }
+
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .app-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .brand {
+        margin-bottom: 20px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        flex: 1;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-area {
+        padding: 22px 15px;
+    }
+
+    .topbar h1 {
+        font-size: 22px;
+    }
+
+    .transaction-box,
+    .history-box {
+        padding: 18px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .account-detail {
+        flex-direction: column;
+    }
+}
